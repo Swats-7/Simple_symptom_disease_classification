@@ -1,2 +1,2 @@
 # Simple_symptom_disease_classification
-this repository consists of simple python projects
+Download the dataset from : https://www.kaggle.com/datasets/dhivyeshrk/diseases-and-symptoms-dataset
